@@ -1,0 +1,434 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+.container {
+    max-width: 1100px;
+}
+
+.form-label {
+    font-size: 13px;
+    color: #444;
+}
+
+.form-control,
+.form-select {
+    border-radius: 4px;
+    border-color: #e5e5e5;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #db4444;
+    box-shadow: none;
+}
+
+.btn-danger {
+    background-color: #db4444;
+    border-color: #db4444;
+    font-size: 13px;
+}
+
+.btn-danger:hover {
+    background-color: #b83232;
+}
+
+.badge {
+    font-size: 12px;
+}
+
+/* CONTACT CONTAINER */
+
+.contact-container {
+    max-width: 1150px;
+    margin: 60px auto;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb-text {
+    display: flex;
+    gap: 12px;
+    font-size: 13px;
+    margin-bottom: 60px;
+}
+
+.breadcrumb-text a {
+    color: gray;
+    text-decoration: none;
+}
+
+.breadcrumb-text span:last-child {
+    color: black;
+}
+
+/* CONTACT CONTENT */
+
+.contact-content {
+    align-items: stretch;
+}
+
+/* LEFT BOX */
+
+.contact-box {
+    padding: 25px;
+    height: 100%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.contact-item {
+    padding: 5px 0;
+}
+
+.contact-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.contact-title h6 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.contact-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #db4444;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px;
+}
+
+.contact-item p {
+    font-size: 13px;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.contact-box hr {
+    margin: 20px 0;
+}
+
+/* RIGHT BOX */
+
+.message-box {
+    padding: 25px;
+    height: 100%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.message-box .form-control {
+    background-color: #f5f5f5;
+    border: none;
+    border-radius: 0;
+    padding: 12px;
+    font-size: 13px;
+}
+
+.message-box input {
+    height: 45px;
+}
+
+.message-box textarea {
+    resize: none;
+    height: 180px;
+}
+
+.message-box .form-control:focus {
+    box-shadow: none;
+    border: 1px solid #db4444;
+}
+
+/* SEND BUTTON */
+
+.send-button {
+    background-color: #db4444;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 3px;
+    font-size: 13px;
+    border: none;
+}
+
+.send-button:hover {
+    background-color: #b83232;
+    color: white;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    .contact-container {
+        margin: 30px auto;
+    }
+
+    .breadcrumb-text {
+        margin-bottom: 30px;
+    }
+
+    .contact-box,
+    .message-box {
+        height: auto;
+    }
+
+}
+
+.footer {
+    background-color: #DB4444;
+    color: white;
+    padding: 60px 8% 20px;
+    margin-top: 60px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-box {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-box h3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.footer-box p {
+    color: white;
+    font-size: 14px;
+}
+
+.footer-box a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-box a:hover {
+    color: #222;
+}
+
+.email-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid white;
+    padding: 8px;
+    border-radius: 4px;
+    width: 200px;
+}
+
+.email-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 150px;
+}
+
+.email-box input::placeholder {
+    color: white;
+}
+
+.email-box button {
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.app-images img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.copyright {
+    text-align: center;
+    color: white;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 20px;
+    margin-top: 50px;
+    font-size: 13px;
+}
+
+/* SALE */
+
+.open {
+    background-color: rgb(255, 72, 72);
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.open a {
+    color: white;
+    font-weight: bold;
+}
+
+.paragraph {
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.h4 {
+    font-size: 25px;
+    font-weight: 600;
+    margin-right: 20px;
+}
+
+.h {
+    padding-inline: 100px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: rgb(255, 72, 72);
+}
+
+.shop {
+    color: white;
+    height: 35px;
+    width: 75px;
+    background-color: #e33b3b;
+    text-align: center;
+    border-radius: 5px;
+    padding: 8px;
+}
+
+.shop:hover {
+    background-color: #222;
+    color: white;
+}
+
+.saghead {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search {
+    width: 300px;
+    height: 40px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.wishlist,
+.carticon {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+/* USER */
+
+.istifadeci {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-info {
+    color: black;
+    font-size: 15px;
+}
+
+.logout {
+    color: white;
+    height: 35px;
+    width: 95px;
+    background-color: #e33b3b;
+    border-radius: 5px;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.logout:hover {
+    background-color: #222;
+}
+
+/* BANNER */
+
+.main-banner {
+    background: url("assets/hero.jpg") center/cover no-repeat;
+    padding: 100px 50px;
+    color: white;
+}
+
+.banner-info h1 {
+    font-size: 40px;
+}
+
+.banner-info p {
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 15px;
+    border: none;
+}
+
+
+/* NAV LINKS */
+
+.paragraph1,
+.paragraph2,
+.paragraph3,
+.paragraph4 {
+    display: inline-block;
+    margin: 20px;
+}

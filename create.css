@@ -1,0 +1,135 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+/* SALE */
+
+.open {
+    background-color: rgb(255, 72, 72);
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.open a {
+    color: white;
+    font-weight: bold;
+}
+
+.paragraph {
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.h4 {
+    font-size: 25px;
+    font-weight: 600;
+    margin-right: 20px;
+}
+
+.h {
+    padding-inline: 100px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: rgb(255, 72, 72);
+}
+
+.shop {
+    color: white;
+    height: 35px;
+    width: 75px;
+    background-color: #e33b3b;
+    text-align: center;
+    border-radius: 5px;
+    padding: 8px;
+}
+
+.shop:hover {
+    background-color: #222;
+    color: white;
+}
+
+.saghead {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search {
+    width: 300px;
+    height: 40px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.wishlist,
+.carticon {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+/* USER */
+
+.istifadeci {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-info {
+    color: black;
+    font-size: 15px;
+}
+
+.logout {
+    color: white;
+    height: 35px;
+    width: 95px;
+    background-color: #e33b3b;
+    border-radius: 5px;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.logout:hover {
+    background-color: #222;
+}
+
+
+.yarat{
+    width: 500px;
+    margin-left: 600px;
+}
