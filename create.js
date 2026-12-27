@@ -1,92 +1,25 @@
-// Example starter JavaScript for disabling form submissions if there are invalid fields
-(() => {
-  'use strict'
 
-  // Fetch all the forms we want to apply custom Bootstrap validation styles to
-  const forms = document.querySelectorAll('.needs-validation')
+let form = document.querySelector(".yarat");
+let reset = document.querySelector("#reset");
 
-  // Loop over them and prevent submission
-  Array.from(forms).forEach(form => {
-    form.addEventListener('submit', event => {
-      if (!form.checkValidity()) {
-        event.preventDefault()
-        event.stopPropagation()
-      }
-
-      form.classList.add('was-validated')
-    }, false)
-  })
-})()
-
-
-
+let brand = document.querySelector("#brand");
+let model = document.querySelector("#model");
+let description = document.querySelector("#description");
+let price = document.querySelector("#price");
+let rating = document.querySelector("#rating");
+let image = document.querySelector("#image");
 
 // RESET
-
 if (reset && form) {
-
     reset.addEventListener("click", function () {
-
         form.reset();
         form.classList.remove("was-validated");
-        preview.src = "";
-
     });
-
 }
 
 // SAVE PRODUCT
-
 if (form) {
     form.addEventListener("submit", function (event) {
-
-        event.preventDefault();
-
-        form.classList.add("was-validated");
-
-        if (!form.checkValidity()) {
-            return;
-        }
-
-        let mehsullar = JSON.parse(localStorage.getItem("mehsullar")) || [];
-
-        let yeniMehsul = {
-            id: Date.now(),
-            brand: document.querySelector("#brand").value,
-            model: document.querySelector("#model").value,
-            description: document.querySelector("#description").value,
-            price: document.querySelector("#price").value,
-            rating: document.querySelector("#rating").value,
-            image: document.querySelector("#image").value
-        };
-
-        mehsullar.push(yeniMehsul);
-
-        localStorage.setItem("mehsullar", JSON.stringify(mehsullar));
-
-        alert("Product created successfully!");
-
-        window.location.href = "mehsullar.html";
-    });
-}
-
-// RESET
-
-if (reset && form) {
-    reset.addEventListener("click", function () {
-        form.reset();
-        form.classList.remove("was-validated");
-        preview.src = "";
-    });
-}
-
-
-// SAVE
-
-if (form) {
-
-    form.addEventListener("submit", function (event) {
-
         event.preventDefault();
 
         form.classList.add("was-validated");
@@ -100,12 +33,12 @@ if (form) {
 
         let yeniMehsul = {
             id: Date.now(),
-            brand: document.querySelector("#brand").value,
-            model: document.querySelector("#model").value,
-            description: document.querySelector("#description").value,
-            price: document.querySelector("#price").value,
-            rating: document.querySelector("#rating").value,
-            image: document.querySelector("#image").value
+            brand: brand.value.trim(),
+            model: model.value.trim(),
+            description: description.value.trim(),
+            price: price.value,
+            rating: rating.value,
+            image: image.value.trim()
         };
 
         mehsullar.push(yeniMehsul);
@@ -115,86 +48,35 @@ if (form) {
         alert("Product added successfully!");
 
         window.location.href = "created.html";
-
     });
-
-}
-
-// RESET
-
-if (reset && form) {
-
-    reset.addEventListener("click", function () {
-
-        form.reset();
-        form.classList.remove("was-validated");
-        preview.src = "";
-
-    });
-
 }
 
 
-let form = document.querySelector(".yarat");
-
-let sekil = document.querySelector("#image");
 let preview = document.querySelector("#preview");
-let reset = document.querySelector("#reset");
 
 // IMAGE PREVIEW
+if (image && preview) {
 
-sekil.addEventListener("input", function () {
-    preview.src = sekil.value.trim();
-});
+    image.addEventListener("input", function () {
 
-preview.addEventListener("error", function () {
-    preview.src = "";
-});
+        let link = image.value.trim();
 
-// SAVE PRODUCT
+        if (link) {
+            preview.src = link;
+            preview.style.display = "block";
+        } else {
+            preview.src = "";
+            preview.style.display = "none";
+        }
 
-form.addEventListener("submit", function (event) {
+    });
 
-    event.preventDefault();
+    preview.addEventListener("error", function () {
+        preview.src = "";
+        preview.style.display = "none";
+    });
 
-    form.classList.add("was-validated");
-
-    if (!form.checkValidity()) {
-        alert("Please fill in all fields correctly!");
-        return;
-    }
-
-    let mehsullar = JSON.parse(localStorage.getItem("mehsullar")) || [];
-
-    let yeniMehsul = {
-        id: Date.now(),
-        brand: document.querySelector("#brand").value.trim(),
-        model: document.querySelector("#model").value.trim(),
-        description: document.querySelector("#description").value.trim(),
-        price: document.querySelector("#price").value,
-        rating: document.querySelector("#rating").value,
-        image: document.querySelector("#image").value.trim()
-    };
-
-    mehsullar.push(yeniMehsul);
-
-    localStorage.setItem("mehsullar", JSON.stringify(mehsullar));
-
-    alert("Product added successfully!");
-
-    window.location.href = "created.html";
-
-});
-
-// RESET
-
-reset.addEventListener("click", function () {
-
-    form.reset();
-
-    form.classList.remove("was-validated");
-
-    preview.src = "";
-
-});
-
+    preview.addEventListener("load", function () {
+        preview.style.display = "block";
+    });
+}

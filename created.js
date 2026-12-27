@@ -1,60 +1,76 @@
+let mehsulSiyahisi = document.querySelector("#mehsul-siyahisi");
 
-document.addEventListener("DOMContentLoaded", function () {
+function mehsullariGoster() {
 
-    let mehsulSiyahisi = document.querySelector("#mehsul-siyahisi");
+    let mehsullar = JSON.parse(localStorage.getItem("mehsullar")) || [];
 
-    if (!mehsulSiyahisi) {
-        return;
-    }
+    mehsulSiyahisi.innerHTML = "";
 
-    function mehsullariGoster() {
+    mehsullar.forEach(function (mehsul, index) {
 
-        let mehsullar = JSON.parse(localStorage.getItem("mehsullar")) || [];
+        mehsulSiyahisi.innerHTML += `
 
-        mehsulSiyahisi.innerHTML = "";
+            <tr>
 
-        if (mehsullar.length === 0) {
-
-            mehsulSiyahisi.innerHTML = `
-                <tr>
-                    <td colspan="7" class="text-center">
-                        No products added yet.
-                    </td>
-                </tr>
-            `;
-
-            return;
-        }
-
-        mehsullar.forEach(function (mehsul, index) {
-
-            let setir = document.createElement("tr");
-
-            setir.innerHTML = `
                 <td>${index + 1}</td>
+
                 <td>${mehsul.brand}</td>
+
                 <td>${mehsul.model}</td>
+
                 <td>${mehsul.description}</td>
 
                 <td>
-                    <img
-                        src="${mehsul.image}"
-                        width="100"
-                        height="80"
-                        style="object-fit:contain;"
-                        alt="Product">
+                    <img src="${mehsul.image}" width="100" alt="${mehsul.model}">
                 </td>
 
-                <td>${mehsul.price} $</td>
-                <td>${mehsul.rating}/5</td>
-            `;
+                <td>$ ${mehsul.price}</td>
 
-            mehsulSiyahisi.appendChild(setir);
+                <td>${mehsul.rating}</td>
 
-        });
+                <td>
+                    <button class="btn btn-danger"
+                        onclick="mehsuluSil(${mehsul.id})">
+                        Delete
+                    </button>
+                </td>
+
+            </tr>
+
+        `;
+
+    });
+
+    if (mehsullar.length === 0) {
+
+        mehsulSiyahisi.innerHTML = `
+            <tr>
+                <td colspan="8" class="text-center">
+                    No products found
+                </td>
+            </tr>
+        `;
 
     }
 
+}
+
+
+function mehsuluSil(id) {
+
+    let mehsullar = JSON.parse(localStorage.getItem("mehsullar")) || [];
+
+    mehsullar = mehsullar.filter(function (mehsul) {
+
+        return mehsul.id !== id;
+
+    });
+
+    localStorage.setItem("mehsullar", JSON.stringify(mehsullar));
+
     mehsullariGoster();
 
-});
+}
+
+
+mehsullariGoster();

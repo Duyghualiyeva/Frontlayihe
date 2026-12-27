@@ -58,7 +58,6 @@
 }
 
 .carticon {
-    
     text-decoration: none;
     color: inherit;
     border: none;
@@ -69,7 +68,8 @@
     text-decoration: none;
     color: inherit;
 }
-.sebetart{
+
+.sebetart {
     width: 60px;
     height: 35px;
     background-color: #eee;
@@ -133,7 +133,6 @@
 /* RESPONSIVE */
 
 @media (max-width: 768px) {
-
     .mehsul-sehifesi {
         flex-direction: column;
     }
@@ -150,16 +149,11 @@
     .items-container {
         grid-template-columns: repeat(2, 1fr);
     }
-
 }
 
-.item-box{
+.item-box {
     width: 400px;
 }
-
-
-
-
 
 /* FOOTER */
 
@@ -273,4 +267,18 @@
 .paragraph4 {
     display: inline-block;
     margin: 20px;
+}
+
+/* LINK MAVİ RƏNGİNİ VƏ XƏTTİNİ SİLMƏK */
+
+.item-box a {
+    color: black !important;
+    text-decoration: none !important;
+}
+
+.item-box a:visited,
+.item-box a:hover,
+.item-box a:active {
+    color: black !important;
+    text-decoration: none !important;
 }

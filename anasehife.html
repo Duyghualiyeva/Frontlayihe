@@ -89,11 +89,9 @@
                 <div class="profil-duymeleri">
                     <button class="cixis-duymesi" type="button">Log Out</button>
                     <a href="login.html" class="login-link">Log In</a>
-                    <a href="create.html" class="create">Create Product</a>
+                    <a href="created.html" class="create">Create Product</a>
                 </div>
             </div>
-        </div>
-
         </div>
 
     </header>
@@ -225,37 +223,40 @@
 
     <!-- FEATURED -->
 
-    <div class="featured">
+    <div class="kampaniya">
 
-        <h2 class="heading-text">Featured Product</h2>
+        <div class="kampaniya-basliq">
+            <div class="mehsul-yazisi">
+                <span></span>
+                <p>Məhsullarımız</p>
+            </div>
 
-        <div class="featured-item">
+            <h2>Xüsusi təklif</h2>
+        </div>
 
-            <img src="assets/iphone.jpg" alt="Featured smartphone">
+        <div class="kampaniya-banneri">
 
-            <h3>Discover Our Latest Smartphone</h3>
+            <div class="kampaniya-metni">
+                <h4>Pro.Beyond.</h4>
 
-            <button onclick="scrollToProducts()">View Products</button>
+                <h1>iPhone 14 <strong>Pro</strong></h1>
+
+                <p>Hər kəs üçün daha yaxşısını yaratmaq üçün hazırlanıb.</p>
+
+                <button>
+                    <a class="indial" href="./ourproduct.html">İndi al</a>
+                </button>
+            </div>
+
+            <div class="kampaniya-sekli">
+                <img src="https://pngimg.com/uploads/iphone16/iphone16_PNG29.png" alt="iPhone 14 Pro">
+            </div>
 
         </div>
 
     </div>
 
-
-    <p>Our Products</p>
-
-    <h1>Special promotion</h1>
-
-    <h3>Pro. Beyond.</h3>
-
-    <h1>iPhone 14 Pro</h1>
-
-    <p>Created to change everything for the better. For everyone.</p>
-
-    <button>Shop Now</button>
-
-    <img src="iphone.jpg" alt="iPhone 14 Pro"
-
+    <!-- REVIEWS -->
 
     <div class="reviews" id="about">
 
@@ -309,6 +310,77 @@
 
     </div>
 
+    <!-- OUR PRODUCTS -->
+
+    <div class="mehsul-bolmesi">
+
+        <div class="mehsullar-basliq">
+            <div class="mehsul-yazisi">
+                <span></span>
+                <p>Our Products</p>
+            </div>
+
+            <h2>Explore Our Products</h2>
+        </div>
+
+        <div class="mehsul-kartlari">
+
+            <div class="mehsul-karti birinci-kart">
+
+                <img src="data:image/webp;base64,UklGRgAQAABXRUJQVlA4IPQPAABQgQCdASpfAV8BPj0cjESiIaMRyMS8MAPEtLdd2Acrr7mcLnbdGVbz51e1XbD/yH5Uco3lP/cetrOJWPzyX+z5h/rX/v+4b+s//N7H/oofsYNgg8BNMPbuVpLtlmieXbLNE8u2WaJ5c0la3dFzhGpNkLE5DketA3BznxwTAARZM9b4CZ4b79ne7t8As+kNy8EPUoW6p5LPQu25IYPx+V6vKXL2aIaZbLdefpidXYzK+Sh7J2419x21yQlNZPDbGf2UhwSbMImOfqHDMU2y76QXLEKASi8B50/IWYzY5vXPTYOb04lQ2C2gbJ7q7hT7DmOhc/0z2fEv28Lr8L4A2TphUXCkXlfWkt3sFB9EFweqbzMKWi9fnWfd8Pk0zGec0+aqO3lmRDOlAoZj6+r3QtbYiyt+B4fhK9lucPf5HI8Lt+w5oBVaHQTg+nfKzeGBJVWmvoEkqtUBCv9CTJumUAKqe6Bv2CRAwEq/8E4ehGGhw62wjb14wQgrZQ0KKRsUSj/CC+qj5ZMh9MjKD1OzmFf8AVfpKYEvr/RrUigvGFCHYi9wmQWgyKWpTWN1w2Ex5yqBy9Ar2qpsW1Z3fExJ2eYG7/96T/VVsvdRBt+5q3XbXKvaXvGzLl8S5eb/1EFqQ2YbOg5GMigx88Dm4ApPR/Y7wM1SMLumhDZMen3eD5zy5FFzHQF2ovsgPljaBXJT09y7tsiWkICtvMuaxfMh4uF6in4bxOIRY+Wyb2xgTSTaFNq5GWurqVsOWzXe1ge1/Tspg1SAXgWMxzQkWA3tNE6UBUAQxmDBh1rGl4tZ8mcN7SqY/p85WG5c497J1ZI3yd/q1nbnY85tOPln65wW5lDv3VUOdf0vMsohPlOpZTk5+VvdWfUlzz0doeE2erGoQfkCROABSGRoFPdz5i+VXV/hD6dNnjXGzxoZFpFXaCKwkmkULhSXom35xS6qg/qw2dIk2G1Mx5IwCW4jw88J2y2w4CwBMmv6pm0ovS8flPUUMaLCK+na+9+SEUfO3TXmrMVE8EcNpi4TsM2y6MUf99hTljC1fSAXJquh9Oy7RDom8AJ5pLneiM2UuileZWxlz80ypUTrlF07GzhYOEWYvy52RsGOyv0ohKOHJgBkjU8/i8vY2lYrcIkwDRbMlcrSXaOru4dta/nDanqXNOsL9LfuYYSqM+Ou0gBcnYHyrdTS7LtldzNhj3PJr0Vlgvv6phl76B6asKHeX/iaBI0ApdfE39ANeNicE50026zIlu7guJrCGV19627K1CBtnrK+fEqUxXsZcluQWVgcpQMHMJHZ8kImbSrkcKSPXX7moYbIPAFUP7EuhAXMYkzo3DF619pxwfLN3VUAfTL2mjWku2WaJ5dss0Ty7ZZonl2yzRPLtlmeQAD+/lXQAAAAAAAxY+ZxuQEQXfBrPCTF/3F0OtzZ+d9ubNBWSGRqNVtbjHwnla8idP1CQHjlPE0NgnpYL9AhC6WRYuQseTcnOLMadcrtbQPpTFbfECVpd2pYTdnLpadkcUIKeIHjbnqurfcSEmq1KI2kYzWF3baqme6EQd9q59Qwmt8VKixAdJ8sw0CuHtRDaFmQcXz0E99CMSPd/CEGsRkmsGcoF0mfYLgz2F3oh2jVZKllAgEBJBCWFfXKz62bFpxra2jXsM0OhKC8JLKpxtcwAcDQbQagqcE2pEwDvPbmQOuCl+5HOXN6Mobbf1RPWK2zGjUSUWTZucQjou5o8mPwmR01+Mk7Et7w1b4+gQAqqd8dNSyviQJANDFiAMcczkmLzPs0t2i65FnrMcdpPLgXydV6soQjwHJ43xI4b5fmpypkQO0nMvD7wvth2YqnsUGKZKQPREN+KdiBA6S1yPwH4uayNX+wkIe3vj50Ox2P1RMesS5Jx9Zm8g8TfrU0SAP0MN3DtiWR3sVDhyaNYREPtsUaQIkk79w1Vpy/6I2nR0i6rrw8+RqHeizTAOBWoXPXoBnIX4aR6+5Hv1OsNtKype/Ft/eu3ERQ6nsjOUvwFZ4ym3Sr6BNmBE68dLnv6h6ipX6mqr7GOPT2xFEd2d60Okq2LiTTZkE2OdP67JEgJ1W6VkWWNBznFszjEIp2LtxcayJM6nXAhu/bD5y0egug18MtdT+pph5Ty9qwTX5RWsSD5t246itgJXtgumB2W/JTwv57+SCx7Es65To8bBUoxAR2TD7o8IefodexA0ZwzIsbVW4zpo7NqtYE5EqS1Yi7dGZ6e2tChhJdVTJ0TAhEoTtk7KBW63Z1XQXZ7djH9EK0qHOsRrwGMpCINVOYAgEJO0MMFUau+J3XEr9XDYxEfg52z+CLP7ulzwllqYy5Ipzm4gNElix+b6AQxBJoyTSEm7TYP5enqsoXYKq+HRD4I7/CRtxGmmyHuodvmoIlgxN9xOL2KG6ZhKp6ioMwWaukiSsWC4QziT7XqkhUVFOajG9+D6JzLVWA2udF9KhHuUtXmwjbHwnDu18q/Q1YDuPwlzS8nvuNiu8kwpS7cgL9f5Z9pFKKfkmDqhUjU04wxub/BZC9L1jJ7LZbwviD2jFwQo1bqIx9OjVstBTpob+TkACz8a9acCN+cPCQePqqCNba0D9YtjXRKKkzaxzeRPWB/DzQgXlOSOgaUoQXZo1qHe3OQfqpydL9cAKShcavkC07xVUnDpVkywicgcHtzaKmtDdf6JPKMwBD4RRLZaTm9K643YCYSfob7+iVc+d9hBU4jopQu9DF7aPbYJX4YvBlDeP+pNC29YyU9BXfDeOhHPXMb14W9Edlf8vYQQT94Qry7bXayQcUOnJm2KLcAuFWZDc+69vhI0xiUGNQ4145idaUjjVeJtRMwVV8erv45RrRORsBzNsj/sOVBF+QgqDVWBImln77zbNCWnpXKBFtrV7chCiZ8QBzf/GHHK/DfRcCpOPLeJaC8s5YHrmrvuel8o5b3xWwzfhEVS234zXj84iLs29W3hMiXoXwEDIJ3QuyPM5fCl03r9OvAN7lo47d77jOXqWevY48k8YdDn5yPPtRLMzg68ERkl/ZqtAEkxd982YwSLA4U/ltAoOoOTK+25+q+TGNIBDgCnXCZicdK17T+J6TkPxzHvVRUskqYFjL4aGXJ4wfidFhQnmmgs9eRIsS8H+m7yljCqWTVMiXr+a9cV9GJcKotNd8obQaTsevU414QwSvmS+3N0XM5VZMLo9hLBPZlaLWSu+XKeq7Z3ac5WR2v0kXksjn1alCUcz0KCdSAI9/a1q7AtP43/WA9riZC+FCmwDRtNlk4UpB7HKVVyVTVzR2bFhsC6C5QVNXZjJCnleSFoniYUWhlHs+dnlMm8bbUWyJf3+TGeOiPkRnqx3mFHMFl6hqIal1ERyaCPl+iSio172JFflfq9pSGn++kXEuvQP1uYvQrlqXuZ19GuMSc28RGsU1rGtItID3wloc2uBGYLw1ORsPPg4L3Hok4FF1fOZD6sJ0DhuHquAAb8krrbPJincuTKhVhb2PlPnru4UvZquEO4J2mTY7aR0GnKxtwCgtO3jF7/DX+hWShMfXp2LM+Iq9YTo4E8S1kut7ydJJ1xkJv3+cOvwnUDW2ogYq9iE7ye4SLWSztafuePtw+d1ceKhGxUdONXxv3jLnr02T5aqhRLgPYIF9Dis5P/kyWIBU4J4jk/S75Cvz/rS7oFCtDUs5KchvoahR0ZLRTYrOSTEZq8X56iIAw+We6SxzUt9Y5uHCm09OhQ0c1qf6fp+Z5/dPKGbYARtiJnEtOo4v6U1jsRa3rTpynO8DXrnms9Lkpzpy6D/1vyDpSuMnKzM+3aFmcSMaTmegoJH92phpFO9CoWM2fJBrlKbnxO1LMkrCSk3DG+9QHjbbzrNIBwFeQmW/R6N1fX9JBIxO7J+Jn+nO+BkgAfbU2u4lxVh8JkKm8275CW2V4hhzYWer0jvfWWKU16XTyWyhREVb7bGit065TYY00rZDGSNaC+7Y6aR3yu1VX769P4nqpaC/YLybN0/gZVwFVwpwVZHYwscHFR/jlP7ah8VbCYdiS6Rx++6JOjYsN/Zdyy0YMr32HForSnYPAuvXQuW/7FsBXVokroCN7Y11zyT6PDrfqe1A8kIa8LfhTHbCSpmbzg4WHzKvJmdeXA8vZhwAGpQ27w+YpSgobtcdcdi7V4ahS18eQJatuXmJ6hVdgR/7Nf86bDr/g1/w3ChndH2cSzRlpGII3WEnSODoVs0sRoxUUMTjZY4fItzGvobQye+Lu+Ml46NZJNXqN7Mfa8zxJB4+VUOV7AxzPzulZSHGUsv1415aTbKmCchIrsZuouoruevp9fp9wuh46Nrf3CCPoKp9QUEh8xuxqmz5UhqhefKol4+8O9eryvY/SJxC3HdmrzCOzZCCWIsgxQn4cMoLtZKpiSXmQ2LnJqBxXZUREO2dH4fQQHHHqRZl9zILWBBVLRAC+NgcBH/puihYU0d5OVzCzUzT28J3yPEn9+/HaTPtLXAVWlARken7mPHTxm5Y6XriVEFzBYEMZhTFZlEsSep3/09iyP88+j7QinLgpIzAYqf2lZz8ILhIbGALx6ofpjjF1zWJe8zsHdCa0ZXJRD1h9YMfuKXGHcxUQPm2wRkFqoaXrwC2dfr7uNEkWry755g/QOO205SilChDzxauP77mU6BAHLMdYqXWHaUXvzAuQfPN+FZH4hwXI6KSCwc39rHW1DbKXS+5oqXt7KYS2q7Som4vvafGbd4k62pjtoAB+JY6gFfWCa8kgRpSttBStfTxuziSNVukMsFlHZqrkVIfF8Xns4PfST+4co5lUcupX1rUXmoQMjEXQdAGCqn1IqS5ZHzXyBce6iTlqyUrkzyJIeOY3+vrI9x/OAqKFSb5RfRun/CXQh19X+sRIhMxrfogncLcjR4dif6qAA04W6UYLl/lGL001Glhu3phDwOzZr+0IAChgXKYxX8fuG1aa9YbmchYdpd6GyNzr++SgaLO18h3+CoBqEgAJaQD9xQ3jcYqtSeNlZYLmhLR1jAQQAJcz78mqhaUKsnrNSZOlvWFb4XEQN7+HAsdy1Lu1WGZ+e7JTJslUFoZ6AceY2t9kTLsjDz5ibE/e9DSP1u81v9BaPKirJNdk22fFALYOaLgj+kcn6vZFnscv3cekeYTl8upOfrx0N7mmNjU3pez1dHolNAIyCaaeoIVXHUM8xk9ATR4f8o7fHu8/jJSRwyFYVGBFAmSTSKP15Tgj1vUnwf1qv4QepcZDTQDisq6JtxWCLzXuGsBY8bLrHcDbtzg8hJS7HgBsZdhhX4iFn+iK7PbzE6/t2ZwjVvCcE6Pmp4Vid4Sx+BQgKts6/lMEyBti6ZTdpMyYVnma0AfE5zJzIqj3ocbHnO+ByUquSCLy/rqgBszUqWKAb5n4KK54OfU0kK54p6UX5QrnRYuiDlKByi2T535T78rC8PvBCgqbh37ZAgAAAAAAAAAAAAA"
+                    alt="Popular Products">
+
+                <h3>Popular Products</h3>
+
+                <p>iPad combines a magnificent 10.2-inch Retina display, incredible performance, multitasking and ease
+                    of use.</p>
+
+                <a href="ourproduct.html">Shop Now</a>
+            </div>
+
+            <div class="mehsul-karti ikinci-kart">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKhD6hiDymGenbwATgp43e4QD-kb5adbj1qQJCxes-xA&s.png"
+                    alt="Ipad Pro">
+
+                <h3>Ipad Pro</h3>
+
+                <p>iPad combines a magnificent 10.2-inch Retina display, incredible performance, multitasking and ease
+                    of use.</p>
+
+                <a href="ourproduct.html">Shop Now</a>
+            </div>
+
+            <div class="mehsul-karti ucuncu-kart">
+
+                <img src="https://images.samsung.com/is/image/samsung/assets/tr/f2607/buying-guides/intro/IMG_MO_720x540_B8_cream.png?$720_N_PNG$"
+                    alt="Samsung Galaxy">
+
+                <h3>Samsung Galaxy</h3>
+
+                <p>iPad combines a magnificent 10.2-inch Retina display, incredible performance, multitasking and ease
+                    of use.</p>
+
+                <a href="ourproduct.html">Shop Now</a>
+            </div>
+
+            <div class="mehsul-karti dorduncu-kart">
+
+                <img src="https://www.notebookcheck.com/fileadmin/_migrated/pics/overview_bigair_two20080115.png"
+                    alt="Macbook Pro">
+
+                <h3>Macbook Pro</h3>
+
+                <p>iPad combines a magnificent 10.2-inch Retina display, incredible performance, multitasking and ease
+                    of use.</p>
+
+                <a href="ourproduct.html">Shop Now</a>
+            </div>
+
+        </div>
+
+    </div>
+
     <!-- FOOTER -->
 
     <footer class="footer">
@@ -355,7 +427,7 @@
                 <p>Save $3 with App New User Only</p>
 
                 <div class="app-images">
-                    <img src="qrcode.png" alt="QR Code">
+                    <img src="" alt="QR Code">
                 </div>
 
                 <p>Facebook | Instagram | LinkedIn</p>
@@ -370,7 +442,7 @@
     </footer>
 
     <script src="anasehife.js"></script>
+    <script src=""></script>
 
 </body>
-
 </html>
